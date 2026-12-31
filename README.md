@@ -1,6 +1,6 @@
 # Hi, I'm Abdullah Faris
 
-**International Business Student (Germany) | AI Automation, Applied ML & Business Analytics**
+**International Business Student (Germany)**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-theabdullahfaris-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/theabdullahfaris/)
 [![Email](https://img.shields.io/badge/Email-abdullahfaris723%40gmail.com-EA4335?logo=gmail&logoColor=white)](mailto:abdullahfaris723@gmail.com)
