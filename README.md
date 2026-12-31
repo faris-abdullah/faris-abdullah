@@ -1,10 +1,10 @@
 # Hi, I'm Abdullah Faris
 
-**International Business Student (Germany / DACH) | AI Automation, Applied ML & Business Analytics**
+**International Business Student (Germany) | AI Automation, Applied ML & Business Analytics**
 
 I bridge international business strategy, operations, and regulatory domains with hands-on AI and software engineering—building tested, transparent tools that solve real-world workflows instead of toy demos.
 
-*Open to Working Student & Internship roles in AI, Business Analytics, Strategy, and Operations.*
+*Open to Working Student & Internship roles in AI, Strategy, and Operations.*
 
 ---
 
