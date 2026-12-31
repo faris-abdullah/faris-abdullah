@@ -2,6 +2,9 @@
 
 **International Business Student (Germany) | AI Automation, Applied ML & Business Analytics**
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-theabdullahfaris-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/theabdullahfaris/)
+[![Email](https://img.shields.io/badge/Email-abdullahfaris723%40gmail.com-EA4335?logo=gmail&logoColor=white)](mailto:abdullahfaris723@gmail.com)
+
 I bridge international business strategy, operations, and regulatory domains with hands-on AI and software engineering—building tested, transparent tools that solve real-world workflows instead of toy demos.
 
 *Open to Working Student & Internship roles in AI, Strategy, and Operations.*
@@ -22,11 +25,3 @@ I bridge international business strategy, operations, and regulatory domains wit
 - **AI & Applied ML:** Explainable ML (`scikit-learn`), AI Agent Workflows, Structured Extraction, Zero-Fabrication Guardrails & Automated Testing
 - **Software & Automation:** Python, TypeScript / Next.js, Google Workspace Automation (Gmail, Drive, Sheets), `pytest`, GitHub Actions CI/CD, Git
 - **Business & Domain:** International Business, Financial & Regulatory Modeling (Swiss KVG/KVV, FADP), Process Automation, Multilingual Localization (EN / DE)
-
-<!--
-Optional: Uncomment and replace with your LinkedIn / Email once ready:
----
-## Connect
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-HANDLE/)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?logo=gmail&logoColor=white)](mailto:your.email@example.com)
--->
